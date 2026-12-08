@@ -1,0 +1,12 @@
+{
+  "name": "minemods-hub",
+  "version": "1.0.0",
+  "description": "MineMods Hub - Best Minecraft Mods",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
